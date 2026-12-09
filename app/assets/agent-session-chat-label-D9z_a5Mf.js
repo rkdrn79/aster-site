@@ -1,0 +1,1 @@
+import{mm as e}from"./store-BZHS5ry6.js";function t(t){return`${e(t)} Chat`}export{t};
