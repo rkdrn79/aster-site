@@ -1,0 +1,1 @@
+export{Yn as sendFigureQuickRequest}from"./App-pN59wNwx.js";

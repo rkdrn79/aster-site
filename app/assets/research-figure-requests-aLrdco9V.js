@@ -1,1 +1,0 @@
-export{Yn as sendFigureQuickRequest}from"./App-Deb3Tj56.js";
