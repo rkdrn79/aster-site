@@ -1,1 +1,0 @@
-export{$n as sendFigureQuickRequest}from"./App-DbAs47Oy.js";

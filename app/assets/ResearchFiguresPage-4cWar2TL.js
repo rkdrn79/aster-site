@@ -1,1 +1,0 @@
-export{pn as ResearchFiguresPage}from"./App-DbAs47Oy.js";

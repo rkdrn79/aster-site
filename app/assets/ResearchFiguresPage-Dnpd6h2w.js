@@ -1,0 +1,1 @@
+export{pn as ResearchFiguresPage}from"./App-9YTl4RLp.js";

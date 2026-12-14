@@ -1,0 +1,1 @@
+import{dt as e}from"./App-9YTl4RLp.js";function t(t){return e({worktreeId:t.worktreeId,tabId:t.tabId,leafId:t.leafId,executionHostId:t.executionHostId??null})}export{t};

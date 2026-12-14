@@ -1,1 +1,0 @@
-import{Gg as e}from"./store-CivRVtG5.js";import{o as t}from"./delete-worktree-flow-BEaeB4Yp.js";function n(n){return e(n)?t():n}function r(e,t){let r=e?.removalError&&!t?.isDeleting?e.removalError:t?.error??null;return r===null?null:n(r)}export{r as n,n as t};
