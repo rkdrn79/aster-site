@@ -1,0 +1,1 @@
+import{N as e}from"./useMountedRef-C4ujx8R1.js";var t=e(`chevron-up`,[[`path`,{d:`m18 15-6-6-6 6`,key:`153udz`}]]);export{t};

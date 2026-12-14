@@ -1,0 +1,1 @@
+export{ar as startWantedFigureCritic}from"./App-DbAs47Oy.js";

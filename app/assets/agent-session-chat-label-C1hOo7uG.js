@@ -1,1 +1,0 @@
-import{mm as e}from"./store-BrvC9M_c.js";function t(t){return`${e(t)} Chat`}export{t};
