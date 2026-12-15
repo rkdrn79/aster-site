@@ -1,1 +1,0 @@
-import{PI as e}from"./store-MFJ30Hdy.js";function t(t){return t.displayName.trim()||n(t.branch)||e(t.path)||t.path}function n(e){let t=e?.trim();return t?t.startsWith(`refs/heads/`)?t.slice(11):t:null}export{t};

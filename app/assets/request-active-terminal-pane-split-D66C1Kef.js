@@ -1,0 +1,1 @@
+import{s as e}from"./activate-tab-and-focus-pane-BH3Wuj2g.js";function t(t){window.dispatchEvent(new CustomEvent(e,{detail:t}))}export{t};
