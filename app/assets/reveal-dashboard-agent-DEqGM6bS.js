@@ -1,0 +1,1 @@
+import{ft as e}from"./App-BlYSLrF4.js";function t(t){return e({worktreeId:t.worktreeId,tabId:t.tabId,leafId:t.leafId,executionHostId:t.executionHostId??null})}export{t};

@@ -1,1 +1,0 @@
-import{a as e}from"./i18n-ULN25hjS.js";function t(t,n){return e(t,n)}export{t};

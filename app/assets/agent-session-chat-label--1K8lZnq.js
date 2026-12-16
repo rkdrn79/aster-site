@@ -1,1 +1,0 @@
-import{hm as e}from"./store-Du2Voa5G.js";function t(t){return`${e(t)} Chat`}export{t};

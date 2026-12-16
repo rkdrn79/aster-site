@@ -1,1 +1,0 @@
-export{er as sendFigureQuickRequest}from"./App-B7FhdcPq.js";

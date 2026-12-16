@@ -1,1 +1,0 @@
-import{dt as e}from"./App-B7FhdcPq.js";function t(t){return e({worktreeId:t.worktreeId,tabId:t.tabId,leafId:t.leafId,executionHostId:t.executionHostId??null})}export{t};
