@@ -1,1 +1,0 @@
-import{hm as e}from"./store-k7Gn9Dlo.js";function t(t){return`${e(t)} Chat`}export{t};

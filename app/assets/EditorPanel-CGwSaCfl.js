@@ -1,1 +1,0 @@
-export{yi as default}from"./App-BlYSLrF4.js";

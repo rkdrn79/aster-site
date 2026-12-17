@@ -1,1 +1,0 @@
-import{RP as e}from"./store-k7Gn9Dlo.js";function t(t){let n=t.url?e(t.url):null;return n?{type:n.type,number:n.number}:{type:t.type,number:t.number}}export{t};

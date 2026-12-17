@@ -1,1 +1,0 @@
-import{BN as e,RM as t,eN as n,ij as r}from"./store-k7Gn9Dlo.js";import{s as i}from"./execution-host-CWlLMrqi.js";function a(a,o){let s=e(o);if(s?.type===`folder`){let e=t(a).find(({id:e})=>e===s.folderWorkspaceId);return e?r(e,a.projectGroups):null}let c=s?.type===`worktree`?s.worktreeId:o,l=a.repos.find(({id:e})=>e===n(c));return l?i(l):null}export{a as t};

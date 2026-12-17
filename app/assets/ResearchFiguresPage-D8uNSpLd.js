@@ -1,1 +1,0 @@
-export{gn as ResearchFiguresPage}from"./App-BlYSLrF4.js";

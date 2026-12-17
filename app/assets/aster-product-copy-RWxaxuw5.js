@@ -1,0 +1,1 @@
+import{a as e}from"./i18n-BPlzBB8k.js";function t(t,n){return e(t,n)}export{t};

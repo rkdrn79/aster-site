@@ -1,1 +1,0 @@
-export{or as sendFigureQuickRequest}from"./App-BlYSLrF4.js";

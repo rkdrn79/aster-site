@@ -1,1 +1,0 @@
-export{dr as startWantedFigureCritic}from"./App-BlYSLrF4.js";
