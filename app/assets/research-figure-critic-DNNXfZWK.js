@@ -1,0 +1,1 @@
+export{fr as startWantedFigureCritic}from"./App-CbuPwBco.js";

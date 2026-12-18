@@ -1,0 +1,3 @@
+import{n as e}from"./store-DBYLgS2i.js";var t=/^ */;function n(e){let n=e.endsWith(`\r`),r=n?e.slice(0,-1):e;return{indent:t.exec(r)?.[0].length??0,text:r,terminator:n?`\r`:``}}function r(e){let t=1/0;for(let{indent:n,text:r}of e)if(n!==r.length&&(t=Math.min(t,n),t===0))return 0;return Number.isFinite(t)?t:0}function i(e){let t=e.split(`
+`).map(n),i=r(t);return i===0?e:t.map(({indent:e,text:t,terminator:n})=>t.slice(Math.min(e,i))+n).join(`
+`)}function a(t){let n=t.getSelection();return e.getState().settings?.terminalCopyTrimsGutter===!1?n:i(n)}export{a as t};
