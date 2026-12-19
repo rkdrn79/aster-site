@@ -1,0 +1,1 @@
+export{sr as sendFigureQuickRequest}from"./App-1NdT72tv.js";

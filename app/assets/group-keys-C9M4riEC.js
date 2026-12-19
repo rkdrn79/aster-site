@@ -1,0 +1,1 @@
+import{GN as e,sj as t}from"./store-DuOcuzTI.js";function n(e){return e?`project-group:${e}`:t}var r=`pinned`,i=`lineage:`;function a(e){return`${i}${e}`}function o(t){return a(t.hostId?e(t):t.id)}export{n,o as r,r as t};
