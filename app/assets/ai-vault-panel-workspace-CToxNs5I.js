@@ -1,1 +1,0 @@
-import{H as e,V as t}from"./store-patch-BVzR9sNg.js";function n(n,r){let i=t(n,r.worktreeId,r.executionHostId),a=r.worktreeId===n.activeWorktreeId;return{worktree:i,repo:e(n,a?n.activeRepoId:i?.repoId??null)}}export{n as t};

@@ -1,0 +1,1 @@
+export{gi as default}from"./App-B7i-JZwh.js";

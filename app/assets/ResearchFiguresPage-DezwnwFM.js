@@ -1,1 +1,0 @@
-export{_n as ResearchFiguresPage}from"./App-1NdT72tv.js";

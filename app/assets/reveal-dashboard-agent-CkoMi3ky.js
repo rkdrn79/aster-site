@@ -1,1 +1,0 @@
-import{ft as e}from"./App-1NdT72tv.js";function t(t){return e({worktreeId:t.worktreeId,tabId:t.tabId,leafId:t.leafId,executionHostId:t.executionHostId??null})}export{t};

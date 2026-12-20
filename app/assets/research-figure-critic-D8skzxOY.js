@@ -1,1 +1,0 @@
-export{fr as startWantedFigureCritic}from"./App-1NdT72tv.js";

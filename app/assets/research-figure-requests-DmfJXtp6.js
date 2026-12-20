@@ -1,0 +1,1 @@
+export{sr as sendFigureQuickRequest}from"./App-B7i-JZwh.js";
