@@ -1,0 +1,1 @@
+import{hm as e}from"./store-CxcdcPeU.js";function t(t){return`${e(t)} Chat`}export{t};

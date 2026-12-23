@@ -1,0 +1,1 @@
+import{Jx as e,n as t,xD as n,xS as r}from"./store-CxcdcPeU.js";import{t as i}from"./web-runtime-session-tab-lifecycle-M4zlYNZm.js";function a(a,o,s){let c=t.getState(),l=n(c,a);l&&r(l)&&i({worktreeId:a,tabId:o,environmentId:l,leafId:s,expectedCurrentLocalTabId:e(c,a)})}export{a as t};

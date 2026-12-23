@@ -1,0 +1,1 @@
+import{c as e,s as t}from"./web-index-BsP9Flsp.js";async function n(n){let r=await e(n);await window.api.ui.writeClipboardImage(`data:image/png;base64,${await t(r)}`)}export{n as t};

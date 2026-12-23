@@ -1,1 +1,0 @@
-import{op as e}from"./store-CNknVDfH.js";import{n as t,t as n}from"./use-compact-viewport-NEj5U1kz.js";function r(){return t()&&e()}function i(){return e()&&n()}var a=13;function o(e){return i()?Math.min(e,a):e}export{r as n,o as t};

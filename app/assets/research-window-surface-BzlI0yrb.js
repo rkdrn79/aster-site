@@ -1,0 +1,1 @@
+import{J as e}from"./stale-document-visibility-01CLQULX.js";var t=null,n=null;function r(){return n}function i(){return t}function a(){return t!==null}function o(){return t!==null&&n===null}function s(){o()&&window.close()}e(()=>({tabId:null,seq:0}));function c(e,t){return!1}export{r as a,c as i,o as n,i as o,a as r,s as t};

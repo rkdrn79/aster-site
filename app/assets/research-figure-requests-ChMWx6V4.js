@@ -1,0 +1,1 @@
+export{sr as sendFigureQuickRequest}from"./App-CPGFSy_Q.js";

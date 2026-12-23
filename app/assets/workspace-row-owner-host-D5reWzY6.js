@@ -1,1 +1,0 @@
-import{VN as e,aj as t,tN as n,zM as r}from"./store-CNknVDfH.js";import{s as i}from"./execution-host-CWlLMrqi.js";function a(a,o){let s=e(o);if(s?.type===`folder`){let e=r(a).find(({id:e})=>e===s.folderWorkspaceId);return e?t(e,a.projectGroups):null}let c=s?.type===`worktree`?s.worktreeId:o,l=a.repos.find(({id:e})=>e===n(c));return l?i(l):null}export{a as t};

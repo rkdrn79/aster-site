@@ -1,1 +1,0 @@
-import{UA as e,n as t,vD as n}from"./store-CNknVDfH.js";import{w as r,x as i}from"./execution-host-CWlLMrqi.js";import{u as a}from"./workspace-file-drag-Unf-sJzD.js";function o(o,s){let c=t.getState(),l=e(c,{workspaceId:s});if(l.kind===`ambiguous`)return;let u=n(c,s),d=l.environmentId,f=u===`local`&&d?r(d):u;a(o,s,f,i(u)?.kind===`ssh`?d:void 0)}export{o as t};

@@ -1,1 +1,0 @@
-export{fr as startWantedFigureCritic}from"./App-B7i-JZwh.js";

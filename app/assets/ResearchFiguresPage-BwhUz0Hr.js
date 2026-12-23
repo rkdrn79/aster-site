@@ -1,0 +1,1 @@
+export{_n as ResearchFiguresPage}from"./App-CPGFSy_Q.js";
