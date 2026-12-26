@@ -1,0 +1,1 @@
+import{a as e}from"./i18n-Csx-6VVb.js";import{AF as t}from"./store-9HBl6Jw4.js";function n(n){if(t(n))return e(`auto.lib.clipboardWriteFailure.tooLarge`,`The text is too large to copy.`)}export{n as t};

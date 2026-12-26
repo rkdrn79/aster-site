@@ -1,1 +1,0 @@
-export{fr as startWantedFigureCritic}from"./App-CPGFSy_Q.js";

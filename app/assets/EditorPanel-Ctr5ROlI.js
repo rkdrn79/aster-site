@@ -1,1 +1,0 @@
-export{gi as default}from"./App-CPGFSy_Q.js";

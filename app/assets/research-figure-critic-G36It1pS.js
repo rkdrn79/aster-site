@@ -1,0 +1,1 @@
+export{_r as startWantedFigureCritic}from"./App-mfdD9pZ-.js";
